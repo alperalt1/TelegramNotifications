@@ -1,0 +1,6 @@
+@ApiTelegramNotifications_HostAddress = http://localhost:5137
+
+GET {{ApiTelegramNotifications_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
